@@ -67,7 +67,7 @@
     },
     {
       "parameters": {
-        "endpointUrl": "https://n8n-gt4s.srv2062361.hstgr.cloud/mcp/0b748b6d-b7a2-45ea-a14c-004d4786ea15",
+        "endpointUrl": "https://YOUR-N8N-DOMAIN/mcp/YOUR-MCP-SERVER-PATH",
         "include": "selected",
         "includeTools": [
           "Calculator",
@@ -87,7 +87,7 @@
     },
     {
       "parameters": {
-        "endpointUrl": "https://n8n-gt4s.srv2062361.hstgr.cloud/mcp-server/http",
+        "endpointUrl": "https://YOUR-N8N-DOMAIN/mcp-server/http",
         "authentication": "mcpOAuth2Api",
         "include": "selected",
         "options": {}

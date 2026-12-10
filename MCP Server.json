@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "path": "0b748b6d-b7a2-45ea-a14c-004d4786ea15"
+        "path": "YOUR-MCP-SERVER-PATH"
       },
       "type": "@n8n/n8n-nodes-langchain.mcpTrigger",
       "typeVersion": 2.1,
@@ -13,7 +13,7 @@
       ],
       "id": "48a07488-101a-4ed9-82e7-de2d94c3a555",
       "name": "MCP Server Trigger",
-      "webhookId": "0b748b6d-b7a2-45ea-a14c-004d4786ea15"
+      "webhookId": "YOUR-MCP-SERVER-PATH"
     },
     {
       "parameters": {
