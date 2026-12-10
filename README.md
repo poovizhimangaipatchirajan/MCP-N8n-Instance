@@ -50,7 +50,7 @@ This version also shows n8n's **instance-level MCP** access (see the screenshot 
 1. **Import** both JSON files into n8n (*Workflows → Import from file*).
 2. **Add credentials:** OpenAI, SerpApi and Gmail (OAuth2).
 3. In the **MCP Server** workflow, open the **MCP Server Trigger**, turn on **Authentication** (Bearer or Header auth), and **activate** the workflow.
-4. Copy the trigger's **Production URL** into the **MCP Client** node in the client workflow, and add the same authentication credential there.
+4. Copy the trigger's **Production URL** into the **MCP Client** node (replacing the `YOUR-N8N-DOMAIN` / `YOUR-MCP-SERVER-PATH` placeholders) in the client workflow, and add the same authentication credential there.
 5. Open the client workflow's **chat** and start asking.
 
 ## 🔐 Security note
